@@ -2,9 +2,9 @@
 
 A Minecraft-themed Rainmeter skin that turns your desktop into an inventory screen. Browse files, launch apps, and keep your shortcuts organized in a familiar grid layout.
 
-![Fullscreen](images/screenshot1.png)
-![App tabs](images/screenshot2.png)
-![File browser](images/screenshot3.png)
+![Fullscreen](images/screenshot1.png) | ![App tabs](images/screenshot2.png)
+---|---
+![File browser](images/screenshot3.png) |
 
 ## Getting started
 
